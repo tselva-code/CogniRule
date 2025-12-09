@@ -1,0 +1,17 @@
+# Development Requirements
+# Additional dependencies for development and CLI
+
+# CLI tool
+click==8.1.7
+
+# Additional test utilities
+pytest-mock==3.12.0
+faker==20.1.0
+
+# Code quality
+pylint==3.0.3
+isort==5.13.2
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.3

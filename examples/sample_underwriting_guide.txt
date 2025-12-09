@@ -1,0 +1,139 @@
+SAMPLE UNDERWRITING GUIDE - COMMERCIAL AUTO
+===========================================
+
+Document ID: SAMPLE_CA_2024
+Version: 2024.1
+Source: Sample Underwriting Department
+Line of Business: Commercial Auto
+
+===========================================
+SECTION 1: DRIVER ELIGIBILITY REQUIREMENTS
+===========================================
+
+1.1 Minimum Age and Experience
+
+All drivers must meet the following minimum requirements:
+
+• Drivers must be at least 25 years of age
+• Drivers must have been continuously licensed for a minimum of 3 years
+• Drivers must have a valid driver's license in good standing
+
+Exception: Drivers aged 21-24 may be considered if they have completed an 
+approved commercial driver training program and have at least 5 years of 
+licensed driving experience.
+
+1.2 Driving Record Criteria
+
+The applicant's driving record must meet these standards:
+
+• No more than 2 moving violations in the past 3 years
+• No DUI/DWI convictions in the past 5 years
+• No at-fault accidents involving bodily injury in the past 3 years
+• No license suspensions or revocations in the past 5 years
+
+If the driver has more than 2 moving violations but fewer than 4, refer to 
+senior underwriter for manual review.
+
+===========================================
+SECTION 2: VEHICLE ELIGIBILITY
+===========================================
+
+2.1 Vehicle Age and Type
+
+Acceptable vehicles must meet the following criteria:
+
+• Vehicles must be no more than 10 years old
+• Vehicles must have a gross vehicle weight under 26,000 pounds
+• Vehicles must be properly maintained with documentation
+
+Vehicles older than 10 years may be considered if they have been inspected 
+within the last 12 months and have a clean safety record.
+
+2.2 Vehicle Usage
+
+Coverage is provided for the following usage types:
+
+• Business use (including delivery and service)
+• Commuting (less than 100 miles per day)
+• Occasional personal use (less than 20% of total mileage)
+
+===========================================
+SECTION 3: COVERAGE LIMITS
+===========================================
+
+3.1 Liability Coverage
+
+Standard liability limits are as follows:
+
+• Minimum bodily injury: $100,000 per person / $300,000 per accident
+• Minimum property damage: $50,000 per accident
+• Maximum combined single limit: $2,000,000
+
+For combined single limits exceeding $1,000,000, umbrella coverage is required.
+
+3.2 Physical Damage Coverage
+
+Comprehensive and collision coverage is available subject to:
+
+• Deductible options: $250, $500, $1,000, or $2,500
+• Coverage limited to actual cash value for vehicles over 7 years old
+• Full replacement cost available for vehicles 7 years old or newer
+
+===========================================
+SECTION 4: RATING AND PRICING
+===========================================
+
+4.1 Base Rate Determination
+
+The base rate is determined by:
+
+• Driver age and experience (primary factor, 40% weight)
+• Vehicle type and age (30% weight)
+• Coverage limits selected (20% weight)
+• Geographic territory (10% weight)
+
+4.2 Surcharges and Discounts
+
+The following surcharges apply:
+
+• New driver (less than 3 years experience): +25%
+• DUI/DWI in past 5-7 years: +50%
+• At-fault accident in past 3 years: +15% per accident
+
+The following discounts may apply:
+
+• Clean driving record (5+ years, no violations): -10%
+• Multiple vehicle discount: -15%
+• Safety equipment (GPS tracking, dash cam): -5%
+• Defensive driving course completion: -8%
+
+===========================================
+SECTION 5: UNDERWRITING REFERRALS
+===========================================
+
+5.1 Mandatory Referral Situations
+
+The following situations require referral to senior underwriter:
+
+• Driver with 3-4 moving violations in past 3 years
+• Vehicle used for hazardous materials transport
+• Coverage limits exceeding $1,500,000
+• Any driver with a history of commercial vehicle accidents
+• Fleet size exceeding 25 vehicles
+
+5.2 Decline Situations
+
+Coverage must be declined for:
+
+• Any driver with DUI/DWI conviction in past 5 years
+• Drivers under age 21
+• Vehicles used primarily for racing or competitive events
+• Applicants with active license suspension
+• Fraudulent application information
+
+===========================================
+END OF SAMPLE GUIDE
+===========================================
+
+This is a sample document for testing the CogniRule Accelerator system.
+In production, replace with actual underwriting guidelines.
